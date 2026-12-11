@@ -38,6 +38,21 @@ public class CalculadoraTarifa {
     }
 
     public int calcularSeguro(int ValorDeclarado) {
-        return 0;
+        if (ValorDeclarado < 0) {
+            throw new IllegalArgumentException("El valor declarado no puede ser negativo");
+        }
+
+        if (ValorDeclarado <= 100000){
+            return 0;
      }
+     int seguro = ValorDeclarado / 50;
+     if(seguro < 3000){
+         return 3000;
+     } 
+    if(seguro > 40000){
+         return 40000;
+     }
+     return seguro;
+    }   
+
 }
