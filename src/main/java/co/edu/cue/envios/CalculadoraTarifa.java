@@ -30,10 +30,14 @@ public class CalculadoraTarifa {
             total = total * 3 / 2;
         }
 
-        if (enviosDelMes > ENVIOS_CLIENTE_FRECUENTE) {
+        if (enviosDelMes > ENVIOS_CLIENTE_FRECUENTE) { 
             total = total * (100 - PORCENTAJE_DESCUENTO) / 100;
         }
 
         return total;
     }
+
+    public int calcularSeguro(int ValorDeclarado) {
+        return 0;
+     }
 }
